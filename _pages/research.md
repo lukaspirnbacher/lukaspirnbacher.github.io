@@ -5,7 +5,7 @@ title: "Research"
 
 ## Publications
 
-**Market Power and Regulation in Pharmaceutical Markets** (with [Klaus Gugler](https://www.wu.ac.at/en/economics/people/gugler-k) and [Florian Szücs](https://www.wu.ac.at/en/economics/people/szuecs-f)), *Journal of the European Economic Association*, forthcoming.
+**Market Power and Regulation in Pharmaceutical Markets** (with [Klaus Gugler](https://www.wu.ac.at/en/economics/people/gugler-k) and [Florian Szücs](https://www.wu.ac.at/en/economics/people/szuecs-f)), *Journal of the European Economic Association*, 2026, 24(6): 2210–2252.
 [DOI](https://doi.org/10.1093/jeea/jvag010) · [Replication package](https://zenodo.org/records/18336693)
 
 <details markdown="1">
